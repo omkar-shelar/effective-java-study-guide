@@ -1,0 +1,6 @@
+{
+  "name": "Effective Java Study Guide",
+  "description": "A comprehensive deep-dive study and senior-level interview preparation guide for Joshua Bloch's Effective Java (3rd Edition).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
